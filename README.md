@@ -3,6 +3,9 @@
 Personal portfolio: AI & data engineering projects, stack and experience. Live at https://owlxx6.github.io
 Static site in plain HTML, CSS and JavaScript. No build step, no dependencies.
 
+Setting up on another computer, daily routine, how the code works and how to change it:
+see [PROJECT.md](PROJECT.md).
+
 ## Structure
 
 ```

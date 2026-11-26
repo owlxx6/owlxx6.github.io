@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taha Yassine Habbou — AI & Data Engineer</title>
+  <meta name="description" content="Portfolio of Taha Yassine Habbou, AI & data engineer: LLM systems, RAG, MLOps and data pipelines. Available for a final-year internship from April 2027.">
+  <meta name="author" content="Taha Yassine Habbou">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Taha Yassine Habbou — AI & Data Engineer">
+  <meta property="og:description" content="LLM systems, RAG, MLOps and data pipelines, built and measured. Available for a final-year internship from April 2027.">
+  <meta property="og:url" content="https://owlxx6.github.io/">
+  <meta property="og:image" content="https://owlxx6.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://owlxx6.github.io/">
+  <meta name="theme-color" content="#06060a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch (error) { /* storage unavailable: keep dark default */ }
+    // ?og renders a clean hero used to regenerate assets/og.png (see README).
+    if (new URLSearchParams(location.search).has('og')) document.documentElement.classList.add('og');
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <canvas id="neural-bg" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="nav-brand" href="#/" aria-label="Taha Yassine Habbou, home">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span class="nav-brand-text">TAHA.AI</span>
+      </a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a class="nav-link" href="#/" data-route="index">Index</a>
+      <a class="nav-link" href="#/work" data-route="work">Work</a>
+      <a class="nav-link" href="#/stack" data-route="stack">Stack</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme"></button>
+    </nav>
+  </header>
+
+  <main id="view" tabindex="-1">
+    <noscript>
+      <section class="container noscript">
+        <h1>Taha Yassine Habbou — AI & Data Engineer</h1>
+        <p>This portfolio needs JavaScript. Find my work on <a href="https://github.com/owlxx6">GitHub</a> and <a href="https://www.linkedin.com/in/taha-habbou-013401254">LinkedIn</a>.</p>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="mono footer-copy">© <span data-year></span> Taha Yassine Habbou</p>
+      <div class="footer-links" data-socials></div>
+    </div>
+  </footer>
+</body>
+</html>
